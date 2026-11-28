@@ -1,42 +1,68 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Title</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Installation | ProAqCT</title>
+  <meta name="description" content="Learn about ProAqCT installation and imaging system integration.">
+  <meta name="theme-color" content="#081728">
+  <link rel="canonical" href="https://www.proaqct.com/install.html">
+  <meta property="og:title" content="Installation | ProAqCT">
+  <meta property="og:description" content="Learn about ProAqCT installation and imaging system integration.">
+  <meta property="og:image" content="https://www.proaqct.com/assets/images/ct-scanner-hero.jpg">
+  <link rel="icon" href="assets/images/logo/proaqct-mark.png" type="image/png">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
 </head>
 <body>
-MINIO_ENDPOINT=http://minio:9000
-EMAIL_BACKEND=django.core.mail.backends.smtp.EmailBackend
-EMAIL_HOST=smtp.gmail.com
-EMAIL_USE_TLS=True
-EMAIL_PORT=587
-EMAIL_HOST_USER=support@proaqct.com
-EMAIL_HOST_PASSWORD=wupc hwuu ycjw elal
-LOAD_PARTIAL_EXAM=0
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="ProAqCT home">
+          <img src="assets/images/logo/proaqct-mark.png" alt="" width="32" height="32">
+          <span>ProA<strong>q</strong>CT</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">Menu</button>
+        <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+          <a href="features.html" aria-current="page">Platform</a>
+          <a href="cms.html">CMS ExRad</a>
+          <a href="physics_support.html">Physics Support</a>
+          <a href="our_story.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a class="mobile-demo" href="contact.html#more-info">Request a demo</a>
+        </nav>
+        <a class="button" href="contact.html#more-info">Request a demo</a>
+    </div>
+  </header>
 
+  <main id="main">
+<section class="section page-hero dark">
+      <div class="container">
+        <p class="eyebrow">Platform</p>
+        <h1>ProAqCT installation</h1>
+        <p class="lead">Learn how ProAqCT connects scanners and integrates dose and image quality into your workflow.</p>
+        <div class="actions"><a class="button" href="features.html#id_it">View installation details</a> <a class="button secondary" href="contact.html">Contact our team</a></div>
+      </div>
+    </section>
+  </main>
 
-ALTER TABLE dose_series ADD COLUMN kvp_per_slice MEDIUMTEXT DEFAULT NULL;
-ALTER TABLE dose_series ADD COLUMN mA_per_slice MEDIUMTEXT DEFAULT NULL;
-ALTER TABLE dose_series ADD COLUMN ctdi_per_slice MEDIUMTEXT DEFAULT NULL;
-ALTER TABLE dose_series ADD COLUMN tissue_noise_per_slice MEDIUMTEXT DEFAULT NULL;
-ALTER TABLE dose_series ADD COLUMN tissue_signal_per_slice MEDIUMTEXT DEFAULT NULL;
-ALTER TABLE dose_series ADD COLUMN air_noise_per_slice MEDIUMTEXT DEFAULT NULL;
-
-ALTER TABLE dose_series ADD COLUMN air_mean_per_slice MEDIUMTEXT DEFAULT NULL;
-
-ALTER TABLE dose_series ADD COLUMN instance_per_slice MEDIUMTEXT DEFAULT NULL;
-
-ALTER TABLE dose_series ADD COLUMN lat_per_slice MEDIUMTEXT DEFAULT NULL;
-ALTER TABLE dose_series ADD COLUMN ap_per_slice MEDIUMTEXT DEFAULT NULL;
-ALTER TABLE dose_series ADD COLUMN wed_per_slice MEDIUMTEXT DEFAULT NULL;
-ALTER TABLE dose_series ADD COLUMN eff_dia_per_slice MEDIUMTEXT DEFAULT NULL;
-
-ALTER TABLE qclog_alert_categories ADD COLUMN exam_body_part VARCHAR(200) DEFAULT NULL;
-
-ALTER TABLE qclog_alert_categories ADD COLUMN console_protocol VARCHAR(200) DEFAULT NULL;
-
-ALTER TABLE qclog_alert_categories ADD COLUMN tech VARCHAR(200) DEFAULT NULL;
-
-
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="brand" href="index.html" aria-label="ProAqCT home">
+          <img src="assets/images/logo/proaqct-mark.png" alt="" width="32" height="32">
+          <span>ProA<strong>q</strong>CT</span>
+        </a>
+        <nav aria-label="Footer navigation">
+          <a href="features.html">Platform</a>
+          <a href="cms.html">CMS ExRad</a>
+          <a href="physics_support.html">Physics Support</a>
+          <a href="our_story.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <p class="footer-bottom">© ProAqCT. All rights reserved.</p>
+    </div>
+  </footer>
 </body>
 </html>

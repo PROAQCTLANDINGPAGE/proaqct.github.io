@@ -1,47 +1,67 @@
-<style>
-  *{
-    transition: all 0.6s;
-}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Not Found | ProAqCT</title>
+  <meta name="description" content="Find your way back to the ProAqCT website.">
+  <meta name="theme-color" content="#081728">
+  <meta property="og:title" content="Page Not Found | ProAqCT">
+  <meta property="og:description" content="Find your way back to the ProAqCT website.">
+  <meta property="og:image" content="https://www.proaqct.com/assets/images/ct-scanner-hero.jpg">
+  <link rel="icon" href="/assets/images/logo/proaqct-mark.png" type="image/png">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+        <a class="brand" href="/index.html" aria-label="ProAqCT home">
+          <img src="/assets/images/logo/proaqct-mark.png" alt="" width="32" height="32">
+          <span>ProA<strong>q</strong>CT</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">Menu</button>
+        <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+          <a href="/features.html">Platform</a>
+          <a href="/cms.html">CMS ExRad</a>
+          <a href="/physics_support.html">Physics Support</a>
+          <a href="/our_story.html">About</a>
+          <a href="/contact.html">Contact</a>
+          <a class="mobile-demo" href="/contact.html#more-info">Request a demo</a>
+        </nav>
+        <a class="button" href="/contact.html#more-info">Request a demo</a>
+    </div>
+  </header>
 
-html {
-    height: 100%;
-}
+  <main id="main">
+<section class="section page-hero dark">
+      <div class="container">
+        <p class="eyebrow">Error 404</p>
+        <h1>This page could not be found</h1>
+        <p class="lead">Explore the ProAqCT platform or return to the homepage.</p>
+        <div class="actions"><a class="button" href="/">Return to homepage</a> <a class="button secondary" href="/features.html">Explore the platform</a></div>
+      </div>
+    </section>
+  </main>
 
-body{
-    font-family: 'Lato', sans-serif;
-    color: #888;
-    margin: 0;
-}
-
-#main{
-    display: table;
-    width: 100%;
-    height: 100vh;
-    text-align: center;
-}
-
-.fof{
-	  display: table-cell;
-	  vertical-align: middle;
-}
-
-.fof h1{
-	  font-size: 50px;
-	  display: inline-block;
-	  padding-right: 12px;
-	  animation: type .5s alternate infinite;
-}
-
-@keyframes type{
-	  from{box-shadow: inset -3px 0px 0px #888;}
-	  to{box-shadow: inset -3px 0px 0px transparent;}
-}
-</style>
-
-
-<div id="main">
-    	<div class="fof">
-        		<h1>Error 404</h1>
-        <h2>Visit us at <a href="https://www.proaqct.com/">www.PROAQCT.com</a></h2>
-    	</div>
-</div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="brand" href="/index.html" aria-label="ProAqCT home">
+          <img src="/assets/images/logo/proaqct-mark.png" alt="" width="32" height="32">
+          <span>ProA<strong>q</strong>CT</span>
+        </a>
+        <nav aria-label="Footer navigation">
+          <a href="/features.html">Platform</a>
+          <a href="/cms.html">CMS ExRad</a>
+          <a href="/physics_support.html">Physics Support</a>
+          <a href="/our_story.html">About</a>
+          <a href="/contact.html">Contact</a>
+        </nav>
+      </div>
+      <p class="footer-bottom">© ProAqCT. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
