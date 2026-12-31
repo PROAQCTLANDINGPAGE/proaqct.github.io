@@ -34,6 +34,7 @@
           <a href="features.html">Platform</a>
           <a href="cms.html">CMS ExRad</a>
           <a href="physics_support.html">Physics Support</a>
+          <a href="switch-program.html">Switch Program</a>
           <a href="our_story.html">About</a>
           <a href="contact.html" aria-current="page">Contact</a>
           <a class="mobile-demo" href="contact.html#more-info">Request a demo</a>
@@ -43,25 +44,26 @@
   </header>
 
   <main id="main">
-<section class="section page-hero dark">
+    <section class="section page-hero dark">
       <div class="container">
         <p class="eyebrow">Contact</p>
-        <h1>Let’s talk about your imaging program</h1>
-        <p class="lead">See how ProAqCT can support your clinical, dose monitoring, and reporting workflows.</p>
+        <h1>See ProAqCT in your imaging workflow</h1>
+        <p class="lead">Review the workflows that matter to your team, from CT image quality and dose alerts to protocol benchmarking and ExRad reporting.</p>
       </div>
     </section>
     <section class="section wash" id="contact-block">
       <div class="container split contact-layout">
         <div class="stack">
-          <h2>Connect with our team</h2>
-          <p class="lead">Choose a time for a demo or send a message to learn about our no-cost, no-obligation trial.</p>
-          <a class="button" href="https://calendly.com/proaqct">Schedule a demo</a>
+          <h2>Book a live demo</h2>
+          <p class="lead">Bring your questions about scanners, protocols, or Epic integration. You can also ask about a no-cost, no-obligation trial.</p>
+          <a class="button" href="https://calendly.com/proaqct">Choose a demo time</a>
+          <a class="text-link" href="switch-program.html">Explore the ProAqCT Switch Program</a>
           <p><a href="mailto:info@proaqct.com">info@proaqct.com</a><br>
             <a href="tel:+18447762728">1-844-PROAQCT (1-844-776-2728)</a></p>
         </div>
         <form class="card contact-form" id="more-info" aria-labelledby="form-heading" method="post"
               action="https://forms.un-static.com/forms/aa632f3d605b3b512afc8ef6be670643e54ce650">
-          <h2 id="form-heading">Request more information</h2>
+          <h2 id="form-heading">Send us a message</h2>
           <label for="name">Full name <input type="text" name="name" id="name" autocomplete="name" required></label>
           <label for="email">Work email <input type="email" name="email" id="email" autocomplete="email" required></label>
           <label for="message">Message <textarea name="message" id="message" aria-describedby="message-hint"></textarea></label>
@@ -90,5 +92,13 @@
       <p class="footer-bottom">© ProAqCT. All rights reserved.</p>
     </div>
   </footer>
+  <script>
+    if (new URLSearchParams(window.location.search).get("topic") === "switch") {
+      document.getElementById("form-heading").textContent = "Request a Competitive Assessment";
+      document.getElementById("message-hint").textContent =
+        "Share your current platform, sites or modalities, and renewal timeline. Please leave out patient information.";
+      document.getElementById("message").defaultValue = "I’m interested in the ProAqCT Switch Program.\n\n";
+    }
+  </script>
 </body>
 </html>
